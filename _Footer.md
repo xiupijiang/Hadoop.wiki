@@ -1,0 +1,1 @@
+[Hadoop历史版本安装](http://blog.fens.me/hadoop-history-source-install/)
